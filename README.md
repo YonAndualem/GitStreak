@@ -2,6 +2,16 @@
 
 GitStreak is a sleek, ultra-fast Chrome extension and Next.js API that tracks your GitHub commit streaks directly from your browser. Keep your momentum going and never miss a day again!
 
+**Live:** [git-streak-phi.vercel.app](https://git-streak-phi.vercel.app)
+
+[![My GitHub streak](https://git-streak-phi.vercel.app/api/streak?user=YonAndualem)](https://git-streak-phi.vercel.app)
+
+Add yours to any README by changing the username:
+
+```markdown
+![GitHub streak](https://git-streak-phi.vercel.app/api/streak?user=YOUR_USERNAME)
+```
+
 ## 🌟 Features
 - **Real-Time Tracking:** Instantly pulls your GitHub contribution graph data using the GraphQL API.
 - **Lightning Fast UI:** Uses optimistic UI caching and local storage for 0ms load times.
@@ -11,9 +21,9 @@ GitStreak is a sleek, ultra-fast Chrome extension and Next.js API that tracks yo
 - **Shareable Markdown:** Generates a dynamic SVG badge of your streak that you can instantly copy into your `README.md` with 1 click.
 
 ## 🛠️ Architecture
-GitStreak is divided into two parts:
+GitStreak has two parts:
 1. **The API (`/src/app/api/streak`)**: A Next.js serverless route that queries the GitHub GraphQL API, processes the rolling 365-day window, and serves both raw JSON arrays (for the extension) and a beautifully formatted SVG badge (for Markdown embeds).
-2. **The Extension (`/extension`)**: A lightweight Chrome Extension built with pure vanilla JS (Manifest V3).
+2. **The Extension (`/extension` for Chrome, `/extension-firefox` for Firefox)**: a lightweight extension built with plain JavaScript (Manifest V3).
 
 ## 🚀 Installation (Local Development)
 1. Clone this repository.
