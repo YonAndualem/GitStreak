@@ -2,9 +2,7 @@
 
 GitStreak is a sleek, ultra-fast Chrome extension and Next.js API that tracks your GitHub commit streaks directly from your browser. Keep your momentum going and never miss a day again!
 
-**Live:** [git-streak-phi.vercel.app](https://git-streak-phi.vercel.app)
-
-[![My GitHub streak](https://git-streak-phi.vercel.app/api/streak?user=YonAndualem)](https://git-streak-phi.vercel.app)
+[![My GitHub streak](https://git-streak-phi.vercel.app/api/streak?user=YonAndualem)](https://github.com/YonAndualem/GitStreak)
 
 Add yours to any README by changing the username:
 
